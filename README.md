@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # マンション管理システム
 
 React Native (Expo) と Firebase を使用したマンション管理システムです。
@@ -107,3 +108,7 @@ npm start
 ## 開発者
 
 開発に関する質問や問題がある場合は、Issueを作成してください。
+=======
+# mobile-client
+SECUREの一旦完成形
+>>>>>>> 6ff1d2f911765bd251d73922b40ce36f5b60f143
